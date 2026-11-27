@@ -12,8 +12,8 @@ The review covered the two Solidity files above at the commit shown. Both findin
 
 ## Findings
 
-| ID | Severity | Title | Location | Status |
-|----|----------|-------|----------|--------|
+| ID | Severity | Title | Location |
+|----|----------|-------|----------|
 | M-1 | Medium | `maxTokenAmountPerUser` bypassed when the payment currency has fewer decimals than the launch token | `src/Launch.sol#L364-L377` |
 | M-2 | Medium | `userTokens` decremented by a currency amount, locking user funds | `src/Launch.sol#L350-L363` |
 

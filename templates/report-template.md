@@ -10,9 +10,9 @@
 
 ## Findings
 
-| ID | Severity | Title | Location | Status |
-|----|----------|-------|----------|--------|
-| M-01 | Medium | <title> | `<file>#Lx-Ly` | Open |
+| ID | Severity | Title | Location |
+|----|----------|-------|----------|
+| M-01 | Medium | <title> | `<file>#Lx-Ly` |
 
 ---
 
