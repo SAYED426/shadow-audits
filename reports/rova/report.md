@@ -10,6 +10,7 @@
 | **Chain** | Base, Ethereum |
 | **Language** | Solidity 0.8.22 (`via_ir`, optimizer on) |
 | **Methodology** | Manual review, threat modelling, Foundry PoCs |
+| **Contest outcome** | Both findings submitted; neither was included in the final judging report (invalid under contest rules) |
 
 ## 1. Summary
 
@@ -25,6 +26,8 @@ I reviewed `Launch.sol` and `Types.sol` at the contest commit. The core flows ar
 | Low | 0 |
 | Informational | 0 |
 | **Total** | **2** |
+
+> **Note on contest validity.** Both findings were submitted to the Sherlock contest but were **not included in the final judging report** — they were judged invalid under the contest rules. The severities above reflect my own assessment of the technical issue, not the judge's decision. See each finding's *Status* row for the outcome.
 
 ## 2. Scope
 
@@ -91,7 +94,7 @@ Both findings below break invariants 2 and 3.
 |---|---|
 | **Severity** | Medium |
 | **Location** | `src/Launch.sol#L364-L377` (check at L368, counter update at L374) |
-| **Status** | Submitted to Sherlock — [judging issue #231](https://github.com/sherlock-audit/2025-02-rova-judging/issues/231) |
+| **Status** | Invalid under contest rules — not included in the final judging report ([issue #231](https://github.com/sherlock-audit/2025-02-rova-judging/issues/231)) |
 
 **Description**
 
@@ -150,7 +153,7 @@ and keep the counter in token units:
 |---|---|
 | **Severity** | Medium |
 | **Location** | `src/Launch.sol#L350-L363` (update at L361); underflow surfaces at L437 and L620 |
-| **Status** | Submitted to Sherlock — [judging issue #312](https://github.com/sherlock-audit/2025-02-rova-judging/issues/312) |
+| **Status** | Invalid under contest rules — not included in the final judging report ([issue #312](https://github.com/sherlock-audit/2025-02-rova-judging/issues/312)) |
 
 **Description**
 
