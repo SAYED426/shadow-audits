@@ -1,0 +1,33 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Dependencies
+node_modules/
+lib/forge-std
+lib/openzeppelin-contracts
+
+# Build artifacts
+out/
+cache/
+artifacts/
+typechain-types/
+broadcast/
+*.log
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Python (audit tooling)
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Slither / Aderyn
+crytic-compile/
+*.sarif
