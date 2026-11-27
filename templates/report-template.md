@@ -6,7 +6,7 @@
 | **Commit** | `<sha>` |
 | **Solc** | `<version>` |
 
-<One paragraph: what the protocol is, what was reviewed, and the headline result. Note the contest outcome here if the findings were submitted.>
+<One paragraph: what the protocol is, what was reviewed, and the headline result.>
 
 ## Findings
 

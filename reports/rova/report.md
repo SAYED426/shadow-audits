@@ -209,7 +209,7 @@ forge install OpenZeppelin/openzeppelin-foundry-upgrades@cbce1e00305e943aa1661d4
 forge test --match-path test/Launch.PoC_M1_MaxTokenBypass.t.sol -vv
 ```
 
-Expected: `test_M1_MaxTokenAmountPerUserBypass` fails on the last assertion — the user holds `4000e18` against a `3000e18` cap:
+Expected: `test_M1_MaxTokenAmountPerUserBypass` fails on the last assertion. The participation is recorded at `4000e18` — above the `3000e18` cap — while the per-user counter holds `1000000000003000000000` (`1000e18` + `3000e6`), because it was incremented by the currency amount instead of the token delta:
 
 ```
 [FAIL: BUG: user exceeded maxTokenAmountPerUser (3000) and got 4000 tokens:
