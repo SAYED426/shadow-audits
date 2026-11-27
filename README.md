@@ -13,10 +13,14 @@ Each audit lives in two places: the **codebase** I reviewed (pinned to the commi
 **Outcome** is the contest result, not my severity call. Sherlock only publishes valid and duplicate findings in its final judging report, so a finding can be a real issue by my analysis and still be **invalid** under the contest's rules. Invalid findings stay listed — they are part of the work — but they are not confirmed vulnerabilities.
 
 <!--
-Add one row per audit, newest first. Keep the counts in sync with the report's findings summary.
-Outcome: Valid / Invalid / Duplicate, with the count.
+Add one row per audit, newest first.
 
-| 2 | [Protocol Name](https://protocol.xyz) | Ethereum | 2026-11-27 | [codebases/protocol-name](codebases/protocol-name) | [reports/protocol-name/report.md](reports/protocol-name/report.md) | 0 | 1 | 3 | 5 | 2 | Valid (1) |
+- Date: YYYY-MM
+- Severity counts: from the findings table in reports/<protocol>/report.md
+- Outcome: the contest result, not the severity call — Valid (n), Invalid (n), Duplicate (n)
+- Folder name is the same under codebases/ and reports/
+
+| 2 | [Protocol Name](https://github.com/org/repo) | Ethereum | 2026-11 | [codebases/protocol-name](codebases/protocol-name) | [reports/protocol-name/report.md](reports/protocol-name/report.md) | 0 | 0 | 1 | 0 | 0 | Valid (1) |
 -->
 
 ## Repository layout
@@ -24,10 +28,11 @@ Outcome: Valid / Invalid / Duplicate, with the count.
 ```
 .
 ├── codebases/                  # Audited source, one folder per protocol
-│   └── <protocol>/
+│   └── <protocol>/             # real repo, minus dependency submodules
 ├── reports/                    # Written findings, one folder per protocol
 │   └── <protocol>/
-│       └── report.md
+│       ├── report.md           # target, commit, solc, findings, inline PoCs
+│       └── findings/           # original writeups (optional)
 ├── templates/
 │   └── report-template.md      # Starting point for every new report
 └── README.md
