@@ -13,6 +13,6 @@ Example:
 reports/
 └── example-protocol/
     ├── report.md
-    └── poc/
-        └── H-01.t.sol
+    └── findings/          # optional: original writeups
+        └── M-01.md
 ```
