@@ -220,12 +220,6 @@ if (userTokenAmount + tokenDelta > settings.maxTokenAmountPerUser) {
 }
 ```
 
-## References
-- Sherlock judging report: M-1 (https://github.com/sherlock-audit/2025-02-rova-judging/issues/231)
-- Contract: https://github.com/sherlock-audit/2025-02-rova/blob/main/rova-contracts/src/Launch.sol#L355-L368
-
----
-
 ## How to Run
 
 ### Prerequisites

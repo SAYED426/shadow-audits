@@ -35,23 +35,6 @@ Outcome: Valid / Invalid / Duplicate, with the count.
 
 `codebases/<protocol>/` and `reports/<protocol>/` share the same folder name so an audit is always one directory lookup away in either direction.
 
-## Adding an audit
-
-1. Copy the audited repo into `codebases/<protocol>/` — the real folder, dropping only dependency submodules (`lib/`, `node_modules/`). Record the exact commit / tag you reviewed in `reports/<protocol>/report.md`.
-2. Copy `templates/report-template.md` to `reports/<protocol>/report.md` and fill it in. Paste PoCs inline; don't add separate `.sol` files.
-3. Add a row to the [Audits](#audits) table above.
-4. If the repo ships an upstream `LICENSE`, keep it inside `codebases/<protocol>/`.
-
-## Severity definitions
-
-| Severity | Meaning |
-|----------|---------|
-| **Critical** | Direct loss of funds or protocol insolvency, exploitable by anyone without special conditions. |
-| **High** | Loss of funds or broken core invariant under realistic conditions, or a privileged-action bypass. |
-| **Medium** | Value loss / DoS / griefing with meaningful constraints, or a broken invariant with limited impact. |
-| **Low** | Minor impact, edge-case correctness, or best-practice deviations with a plausible path to harm. |
-| **Info** | Gas, readability, non-security observations, and hardening suggestions. |
-
 ## Disclaimer
 
 Reports reflect a point-in-time review of the code at the stated commit. They are not a guarantee of security, not a formal audit engagement unless explicitly stated, and do not cover off-chain infrastructure, economic/oracle assumptions beyond what is written, or code changed after the reviewed commit.

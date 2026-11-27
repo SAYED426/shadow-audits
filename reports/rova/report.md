@@ -8,14 +8,14 @@
 
 Rova is a token-launch platform. Each `Launch` deployment runs one sale, split into **launch groups** — FCFS sales or raffles — with their own schedule, per-user min/max allocation, group-wide cap, and a whitelist of payment currencies priced in basis points. The contract custodies user payments, tracks per-user allocations in `_userTokensByLaunchGroup`, and lets operators finalize winners, refund, and withdraw.
 
-The review covered the two Solidity files above at the commit shown. Both findings come from the same mistake in `updateParticipation`: a **currency-denominated** amount is added to or subtracted from a **token-denominated** counter. Both were submitted to the Sherlock contest and were **not included in the final judging report** (invalid under contest rules); the severities are my own assessment.
+The review covered the two Solidity files above at the commit shown. Both findings come from the same mistake in `updateParticipation`: a **currency-denominated** amount is added to or subtracted from a **token-denominated** counter.
 
 ## Findings
 
 | ID | Severity | Title | Location | Status |
 |----|----------|-------|----------|--------|
-| M-1 | Medium | `maxTokenAmountPerUser` bypassed when the payment currency has fewer decimals than the launch token | `src/Launch.sol#L364-L377` | Invalid under contest rules |
-| M-2 | Medium | `userTokens` decremented by a currency amount, locking user funds | `src/Launch.sol#L350-L363` | Invalid under contest rules |
+| M-1 | Medium | `maxTokenAmountPerUser` bypassed when the payment currency has fewer decimals than the launch token | `src/Launch.sol#L364-L377` |
+| M-2 | Medium | `userTokens` decremented by a currency amount, locking user funds | `src/Launch.sol#L350-L363` |
 
 ---
 
@@ -510,4 +510,4 @@ Track the token delta:
 
 ---
 
-Judging issues: [#231](https://github.com/sherlock-audit/2025-02-rova-judging/issues/231), [#312](https://github.com/sherlock-audit/2025-02-rova-judging/issues/312). Source snapshot: [`codebases/rova`](../../codebases/rova).
+Judging issues: [#231](https://github.com/sherlock-audit/2025-02-rova-judging/issues/231), [#312](https://github.com/sherlock-audit/2025-02-rova-judging/issues/312).

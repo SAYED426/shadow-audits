@@ -280,12 +280,6 @@ Update `userTokens` using the token delta, not currency amounts:
 + userTokens.set(request.userId, userTokenAmount - tokenDelta);
 ```
 
-## References
-- Sherlock judging report: M-2 (https://github.com/sherlock-audit/2025-02-rova-judging/issues/312)
-- Contract: https://github.com/sherlock-audit/2025-02-rova/blob/main/rova-contracts/src/Launch.sol#L312-L397
-
----
-
 ## How to Run
 
 ### Prerequisites

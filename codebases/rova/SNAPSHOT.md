@@ -5,13 +5,6 @@
 | **Upstream repo** | https://github.com/dpm-labs/rova-contracts |
 | **Upstream commit** | `b6e0f7228a068dbdfceeca0fb4b8839e3566abb5` |
 | **Contest** | Sherlock — Rova (Feb 2025) |
-| **Source** | copy of `rova-contracts/` from `shadow-audit-2025-02-rova--sherlock` |
-
-This is the real `rova-contracts` tree, not a curated subset. Only `lib/` (Foundry submodules, ~28 MB) is excluded — restore it with the pins below.
-
-Everything else is present: `src/`, `test/` (including both PoC tests), `script/`, `out/` and `cache/` (build artifacts, on disk but ignored by git), and `.vscode/`.
-
-The original `submission/` folder is not included — the writeups live in [`../../reports/rova/findings/`](../../reports/rova/findings/).
 
 ## Reproduce
 
