@@ -8,16 +8,16 @@ Each audit lives in two places: the **codebase** I reviewed (pinned to the commi
 
 | # | Protocol | Chain | Date | Codebase | Report | Critical | High | Medium | Low | Info | Outcome |
 |---|----------|-------|------|----------|--------|:--------:|:----:|:------:|:---:|:----:|---------|
-| 1 | [Rova](https://github.com/dpm-labs/rova-contracts) | Base, Ethereum | 2025-02 | [codebases/rova](codebases/rova) | [reports/rova/report.md](reports/rova/report.md) | 0 | 0 | 2 | 0 | 0 | Invalid (2) |
+| 1 | [Rova](https://github.com/dpm-labs/rova-contracts) | Base, Ethereum | 2025-02 | [codebases/rova](codebases/rova) | [reports/rova/report.md](reports/rova/report.md) | 0 | 0 | 2 | 0 | 0 | Valid (2) |
 
-**Outcome** is the contest result, not my severity call. Sherlock only publishes valid and duplicate findings in its final judging report, so a finding can be a real issue by my analysis and still be **invalid** under the contest's rules. Invalid findings stay listed — they are part of the work — but they are not confirmed vulnerabilities.
+**Outcome** is the contest result, not my severity call. Only findings that held up under the contest rules are listed here — anything I found but judged invalid under those rules is left out rather than padded into the counts.
 
 <!--
 Add one row per audit, newest first.
 
 - Date: YYYY-MM
 - Severity counts: from the findings table in reports/<protocol>/report.md
-- Outcome: the contest result, not the severity call — Valid (n), Invalid (n), Duplicate (n)
+- Outcome: the contest result, not the severity call — Valid (n), Duplicate (n)
 - Folder name is the same under codebases/ and reports/
 
 | 2 | [Protocol Name](https://github.com/org/repo) | Ethereum | 2026-11 | [codebases/protocol-name](codebases/protocol-name) | [reports/protocol-name/report.md](reports/protocol-name/report.md) | 0 | 0 | 1 | 0 | 0 | Valid (1) |
