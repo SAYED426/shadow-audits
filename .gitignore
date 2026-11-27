@@ -3,10 +3,9 @@
 .env.*
 !.env.example
 
-# Dependencies
+# Dependencies (submodules are not vendored)
 node_modules/
-lib/forge-std
-lib/openzeppelin-contracts
+codebases/*/lib/
 
 # Build artifacts
 out/

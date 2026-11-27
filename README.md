@@ -37,8 +37,8 @@ Outcome: Valid / Invalid / Duplicate, with the count.
 
 ## Adding an audit
 
-1. Drop the audited source into `codebases/<protocol>/` and record the exact commit / tag you reviewed in `reports/<protocol>/report.md` (Scope section).
-2. Copy `templates/report-template.md` to `reports/<protocol>/report.md` and fill it in.
+1. Copy the audited repo into `codebases/<protocol>/` — the real folder, dropping only dependency submodules (`lib/`, `node_modules/`). Record the exact commit / tag you reviewed in `reports/<protocol>/report.md`.
+2. Copy `templates/report-template.md` to `reports/<protocol>/report.md` and fill it in. Paste PoCs inline; don't add separate `.sol` files.
 3. Add a row to the [Audits](#audits) table above.
 4. If the repo ships an upstream `LICENSE`, keep it inside `codebases/<protocol>/`.
 

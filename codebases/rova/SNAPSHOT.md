@@ -5,26 +5,11 @@
 | **Upstream repo** | https://github.com/dpm-labs/rova-contracts |
 | **Upstream commit** | `b6e0f7228a068dbdfceeca0fb4b8839e3566abb5` |
 | **Contest** | Sherlock — Rova (Feb 2025) |
-| **Vendored from** | `SAYED426/shadow-audit-2025-02-rova--sherlock` @ `cb537bf` (2025-02-13) |
+| **Source** | copy of `rova-contracts/` from `shadow-audit-2025-02-rova--sherlock` |
 
-## What is included
+This is the real `rova-contracts` tree, not a curated subset. Only `lib/` (Foundry submodules, ~28 MB) is excluded — restore it with the pins below.
 
-```
-src/Launch.sol      876 LOC   in scope
-src/Types.sol       134 LOC   in scope
-script/Deploy.s.sol           deployment script
-test/                         upstream suite + PoC_M1 / PoC_M2
-foundry.toml                  solc 0.8.22, via_ir, optimizer
-remappings.txt
-foundry.lock                  dependency pins
-README.md                     upstream protocol docs
-```
-
-## What is excluded
-
-- `lib/` — Foundry dependencies (~28 MB). Restore with the pins in `foundry.lock`.
-- `out/`, `cache/` — build artifacts.
-- `submission/` — the original writeups live in [`../../reports/rova/findings/`](../../reports/rova/findings/).
+Everything else is present: `src/`, `test/` (including both PoC tests), `script/`, `submission/` (original writeups), `out/` and `cache/` (build artifacts, on disk but ignored by git), and `.vscode/`.
 
 ## Reproduce
 

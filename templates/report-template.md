@@ -2,95 +2,51 @@
 
 | | |
 |---|---|
-| **Auditor** | Shadow Audits |
-| **Date** | YYYY-MM-DD |
+| **Target** | `<path/to/File.sol>` (`<n>` LOC) |
 | **Commit** | `<sha>` |
-| **Repository** | <url> |
-| **Scope** | `src/...` |
-| **Chain** | Ethereum / Base / Arbitrum / ... |
-| **Language** | Solidity ^0.8.x |
-| **Methodology** | Manual review, static analysis, Foundry PoCs |
+| **Solc** | `<version>` |
 
-## 1. Summary
+<One paragraph: what the protocol is, what was reviewed, and the headline result. Note the contest outcome here if the findings were submitted.>
 
-Two or three sentences: what the protocol does, what was reviewed, and the headline result.
+## Findings
 
-| Severity | Count |
-|----------|------:|
-| Critical | 0 |
-| High | 0 |
-| Medium | 0 |
-| Low | 0 |
-| Informational | 0 |
-| **Total** | **0** |
+| ID | Severity | Title | Location | Status |
+|----|----------|-------|----------|--------|
+| M-01 | Medium | <title> | `<file>#Lx-Ly` | Open |
 
-## 2. Scope
+---
 
-Files in scope, with line counts if useful.
-
-```
-src/Foo.sol
-src/Bar.sol
-```
-
-Out of scope: deployment scripts, third-party dependencies, off-chain components.
-
-## 3. Architecture
-
-Short walkthrough of the contracts, their trust boundaries, and the assets at risk. A diagram is welcome.
-
-## 4. Threat model / assumptions
-
-- Who can call what (roles, `onlyOwner`, permissionless paths).
-- Trusted actors and what happens if they go rogue.
-- External dependencies and their failure modes.
-
-## 5. Findings
-
-### [C-01] Title
-
-| | |
-|---|---|
-| **Severity** | Critical |
-| **Location** | `src/Foo.sol#L42-L58` |
-| **Status** | Open |
+### [M-01] <Title>
 
 **Description**
 
-What the bug is, in plain language.
+<What the bug is. Quote the offending code with its real line numbers from the reviewed commit.>
 
 **Impact**
 
-What an attacker gains, or what invariant breaks. Quantify where possible.
+<What an attacker gains or what invariant breaks. Quantify where possible.>
 
 **Proof of concept**
 
+`<test/Path.t.sol>`
+
 ```solidity
-function test_C01() public { ... }
+// Full, self-contained contract.
 ```
+
+**Run**
+
+```bash
+cd codebases/<protocol>
+forge install <deps pinned to the commit you used>
+forge test --match-path <test/Path.t.sol> -vv
+```
+
+Expected: <the assertion that fails or the panic code, with the output block.>
 
 **Recommendation**
 
 ```diff
--    balance -= amount;
-+    balance -= amount;
-+    require(balance >= 0, "underflow");
+- <buggy line>
++ <fixed line>
 ```
-
----
-
-### [H-01] Title
-
-_(repeat the block above)_
-
-## 6. Informational
-
-Low-signal notes: naming, gas, missing events, NatSpec gaps.
-
-## 7. Recommendations
-
-Prioritised, non-finding suggestions for the team.
-
-## 8. Disclaimer
-
-This review reflects the code at the commit above and is not a guarantee of security. It does not cover off-chain infrastructure or code changed after the reviewed commit.
