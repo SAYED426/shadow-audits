@@ -9,7 +9,9 @@
 
 This is the real `rova-contracts` tree, not a curated subset. Only `lib/` (Foundry submodules, ~28 MB) is excluded — restore it with the pins below.
 
-Everything else is present: `src/`, `test/` (including both PoC tests), `script/`, `submission/` (original writeups), `out/` and `cache/` (build artifacts, on disk but ignored by git), and `.vscode/`.
+Everything else is present: `src/`, `test/` (including both PoC tests), `script/`, `out/` and `cache/` (build artifacts, on disk but ignored by git), and `.vscode/`.
+
+The original `submission/` folder is not included — the writeups live in [`../../reports/rova/findings/`](../../reports/rova/findings/).
 
 ## Reproduce
 
