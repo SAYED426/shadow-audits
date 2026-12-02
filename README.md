@@ -9,6 +9,7 @@ Each audit lives in two places: the **codebase** I reviewed (pinned to the commi
 | # | Protocol | Chain | Date | Codebase | Report | Critical | High | Medium | Low | Info | Outcome |
 |---|----------|-------|------|----------|--------|:--------:|:----:|:------:|:---:|:----:|---------|
 | 1 | [Rova](https://github.com/dpm-labs/rova-contracts) | Base, Ethereum | 2025-02 | [codebases/rova](codebases/rova) | [reports/rova/report.md](reports/rova/report.md) | 0 | 0 | 2 | 0 | 0 | Valid (2) |
+| 2 | [Vultisig](https://github.com/code-423n4/2024-06-vultisig) | Ethereum | 2024-06 | [codebases/2024-06-vultisig](codebases/2024-06-vultisig) | [reports/2024-06-vultisig/report.md](reports/2024-06-vultisig/report.md) | 0 | 1 | 1 | 0 | 0 | Confirmed by contest |
 
 **Outcome** is the contest result, not my severity call. Only findings that held up under the contest rules are listed here — anything I found but judged invalid under those rules is left out rather than padded into the counts.
 

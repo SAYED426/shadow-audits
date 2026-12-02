@@ -1,0 +1,14 @@
+{
+  "lib/forge-std": {
+    "rev": "52715a217dc51d0de15877878ab8213f6cbbbab5"
+  },
+  "lib/openzeppelin-contracts": {
+    "branch": {
+      "name": "release-v3.4-solc-0.7",
+      "rev": "04695aecbd4d17dddfd55de766d10e3805d6f42f"
+    }
+  },
+  "lib/v3-core": {
+    "rev": "d8b1c635c275d2a9450bd6a78f3fa2484fef73eb"
+  }
+}

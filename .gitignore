@@ -7,6 +7,9 @@
 node_modules/
 codebases/*/lib/
 
+# Vendored checkouts keep their own history locally, never in the portfolio
+codebases/*/.git/
+
 # Build artifacts
 out/
 cache/
@@ -30,3 +33,6 @@ venv/
 # Slither / Aderyn
 crytic-compile/
 *.sarif
+
+# Local agent instructions
+AGENTS.md
